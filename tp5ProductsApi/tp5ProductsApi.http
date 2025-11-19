@@ -1,0 +1,6 @@
+@tp5ProductsApi_HostAddress = http://localhost:5137
+
+GET {{tp5ProductsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
